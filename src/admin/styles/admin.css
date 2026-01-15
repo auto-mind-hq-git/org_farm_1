@@ -1,0 +1,134 @@
+/* Admin Panel Color Palette */
+:root {
+    --admin-primary: #2E7D32;
+    --admin-primary-dark: #1B5E20;
+    --admin-secondary: #263238;
+    --admin-accent: #FFA726;
+    --admin-success: #66BB6A;
+    --admin-warning: #FF9800;
+    --admin-danger: #EF5350;
+    --admin-bg-light: #F5F5F5;
+    --admin-bg-white: #FFFFFF;
+    --admin-text-main: #333333;
+    --admin-text-light: #FAFAFA;
+}
+
+.admin-wrapper {
+    display: flex;
+    height: 100vh;
+    background-color: var(--admin-bg-light);
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.admin-content {
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+/* Sidebar Styles */
+.admin-sidebar {
+    width: 260px;
+    background-color: var(--admin-secondary);
+    color: var(--admin-text-light);
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease;
+}
+
+.admin-sidebar.collapsed {
+    width: 60px;
+}
+
+.sidebar-header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-menu {
+    flex: 1;
+    padding: 1rem 0;
+    list-style: none;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    color: #B0BEC5;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--admin-text-light);
+    border-left: 3px solid var(--admin-primary);
+}
+
+.sidebar-icon {
+    margin-right: 1rem;
+}
+
+/* Header Styles */
+.admin-header {
+    height: 70px;
+    background-color: var(--admin-bg-white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar {
+    margin-left: 2rem;
+    position: relative;
+}
+
+.search-input {
+    padding: 0.5rem 1rem 0.5rem 2.5rem;
+    border: 1px solid #E0E0E0;
+    border-radius: 4px;
+    width: 300px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.header-icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--admin-danger);
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
